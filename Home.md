@@ -1,4 +1,4 @@
-# 🔫 Outpost Command — Tactical Roster & Intelligence Service
+# Outpost Command — Tactical Roster & Intelligence Service
 
 Welcome to the **Outpost Command** developer documentation wiki!
 
