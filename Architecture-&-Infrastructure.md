@@ -22,3 +22,19 @@ docker compose up -d
 
 # Verify container status
 docker ps
+```
+
+
+# Architecture & Infrastructure (Phase 2)
+
+Outpost Command uses a production-ready, cloud-native architecture built with **Java 21** and **Spring Boot 3.x**. 
+
+In Phase 2, the application transitioned from local containerized execution to an **automated, tested, containerized, and cloud-ready backend platform** deployed on **Amazon Web Services (AWS)** with decoupled **Amazon S3** object storage.
+
+---
+
+## System Architecture Diagram
+
+This diagram maps the client layer, cloud runtime infrastructure on AWS, persistent cloud storage, and the automated testing/CI-CD pipeline.
+
+![Outpost Command Phase 2 Architecture](docs/images/Phase-2.png)
