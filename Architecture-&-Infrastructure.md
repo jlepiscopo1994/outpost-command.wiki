@@ -37,4 +37,4 @@ In Phase 2, the application transitioned from local containerized execution to a
 
 This diagram maps the client layer, cloud runtime infrastructure on AWS, persistent cloud storage, and the automated testing/CI-CD pipeline.
 
-![Outpost Command Phase 2 Architecture](docs/images/Phase-2.png)
+![Outpost Command Phase 2 Architecture](https://github.com/jlepiscopo1994/outpost-command/blob/main/docs/images/Phase-2.png)
